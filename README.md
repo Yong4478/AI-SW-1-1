@@ -17,7 +17,8 @@ GitHub API로 제 저장소 목록을 불러오고, 다크 모드·햄버거 메
 
 | 모바일 |
 | --- |
-| <img src="screenshots/mobile.png" alt="모바일 화면" width="300"> |
+| <img width="741" height="1348" alt="image" src="https://github.com/user-attachments/assets/78ae90a7-24b9-4a34-bc0a-cc04b4a9c86d" />
+ |
 
 ## 사용 기술
 
