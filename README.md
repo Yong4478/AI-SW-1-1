@@ -9,12 +9,13 @@ GitHub API로 제 저장소 목록을 불러오고, 다크 모드·햄버거 메
 
 ## 스크린샷
 
-> 아래 이미지는 예시 데이터로 찍은 화면입니다. 배포한 뒤 본인 화면으로 교체하세요.
+
 
 | 데스크톱 | 다크 모드 |
 | --- | --- |
-| ![데스크톱 화면](screenshots/desktop.png) | ![다크 모드 화면](screenshots/dark.png) |
-| ![데스크톱 프로젝트 섹션](screenshots/desktop-projects.png) | ![다크 모드 프로젝트 섹션](screenshots/dark-projects.png) |
+| <img width="1795" height="1243" alt="image" src="https://github.com/user-attachments/assets/af887008-af8e-4b87-a211-feba1de9c26b" />
+ | <img width="1835" height="1246" alt="image" src="https://github.com/user-attachments/assets/5402c9b1-047e-4847-9c68-5af32e07f5f4" />
+
 
 | 모바일 |
 | --- |
